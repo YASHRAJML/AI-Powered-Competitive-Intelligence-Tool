@@ -1,0 +1,26 @@
+:root{--primary:#4F46E5;--bg:#0f172a;--card:#111827;--text:#e5e7eb;--muted:#9ca3af}
+
+/* Page */
+section.main > div.block-container{padding-top:2rem; max-width:1200px}
+
+/* Title */
+h1{color:var(--text)}
+
+/* Sidebar */
+.css-1d391kg, .st-emotion-cache-1d391kg{background:linear-gradient(180deg,#0f172a,#111827)!important;color:var(--text)!important}
+
+/* Cards */
+.stAlert, .stMarkdown{color:var(--text)}
+
+/* Buttons */
+.stButton>button{background:var(--primary)!important;color:white!important;border:none;border-radius:8px;padding:.6rem 1rem;font-weight:600}
+.stButton>button:hover{filter:brightness(.95)}
+
+/* Tables */
+[data-testid="stDataFrame"]{border:1px solid #222;border-radius:8px}
+
+/* Headers */
+h2, h3{color:var(--text)}
+
+/* Captions */
+.css-q8sbsg, .stCaption{color:var(--muted)!important} 

@@ -1,0 +1,45 @@
+{
+  "pages": [
+    {
+      "url": "https://notion.so/releases",
+      "title": "Notion – Release Notes",
+      "headings": ["AI Autofill", "Database improvements", "Mobile enhancements", "Pricing updates (Plus plan)", "Bug fixes"],
+      "summary_text": "Notion released AI Autofill for databases, improved mobile editing, and adjusted pricing on the Plus plan with better permissions.",
+      "detected_dates": ["2025-07-08", "2025-06-28"]
+    },
+    {
+      "url": "https://asana.com/guide/help/faq/release-notes",
+      "title": "Asana – Release Notes",
+      "headings": ["Portfolio dashboards", "Automation rules", "Security certifications", "Regional data residency"],
+      "summary_text": "Asana introduced portfolio dashboards and expanded automation rules. Enterprise customers now have expanded security and data residency options.",
+      "detected_dates": ["2025-07-01", "2025-06-15"]
+    },
+    {
+      "url": "https://slack.com/blog",
+      "title": "Slack – Blog",
+      "headings": ["Slack AI expands", "New Canvas templates", "Workflow Builder packs", "Partner marketplace"],
+      "summary_text": "Slack expanded Slack AI to more languages, launched Canvas templates, and added marketplace partners. Workflow Builder gets new packs.",
+      "detected_dates": ["2025-07-05", "2025-06-18"]
+    }
+  ],
+  "summary": "Competitors accelerated AI features, enhanced automation and portfolio/timeline visibility, and adjusted packaging for mid-market plans. Enterprise readiness improved via certifications and data residency.",
+  "swot": {
+    "strengths": [
+      "Strong AI roadmap across productivity suite",
+      "Rapid iteration velocity with frequent updates",
+      "Growing partner and template ecosystems"
+    ],
+    "weaknesses": [
+      "Potential pricing complexity for SMBs",
+      "Fragmented automation UX across products"
+    ],
+    "opportunities": [
+      "Upsell AI features to existing users",
+      "Vertical solutions using templates and partners"
+    ],
+    "threats": [
+      "Hyperscalers bundling AI productivity features",
+      "Price pressure from low-cost entrants"
+    ]
+  }
+} 
